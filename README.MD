@@ -940,6 +940,12 @@ your Compose apps.
 
 > Universal sharing function for Compose Multiplatform. Single API for both Android and iOS, using native Android Intent system and iOS UIActivityViewController. Supports file sharing with proper MIME type detection and platform-specific customization options.
 
+[KMP Wheel Picker](https://github.com/software-mansion-labs/kmp-wheel-picker) Modular wheel picker for Compose Multiplatform
+[![GitHub Repo stars](https://img.shields.io/github/stars/software-mansion-labs/kmp-wheel-picker?style=flat)](https://github.com/software-mansion-labs/kmp-wheel-picker)
+[![Maven Central](https://img.shields.io/maven-central/v/com.swmansion.kmpwheelpicker/kmp-wheel-picker)](https://central.sonatype.com/artifact/com.swmansion.kmpwheelpicker/kmp-wheel-picker)
+
+> Modular wheel picker for Compose Multiplatform. Use your own composables for items and window, style items based on position, customize buffer size, animations, and scroll friction. Supports programmatic scrolling with animation.
+
 [ZoomImage](https://github.com/panpf/zoomimage) Library for zoom images
 [![GitHub Repo stars](https://img.shields.io/github/stars/panpf/zoomimage?style=flat)](https://github.com/panpf/zoomimage)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.panpf.zoomimage/zoomimage-core)](https://search.maven.org/artifact/io.github.panpf.zoomimage/zoomimage-core)
